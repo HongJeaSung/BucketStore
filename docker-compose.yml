@@ -55,9 +55,9 @@ services:
       SPRING_PROFILES_ACTIVE: docker
 
       # ✅ DB 연결
-      SPRING_DATASOURCE_URL: jdbc:mysql://localhost:3306/bucketstore?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Seoul
-      SPRING_DATASOURCE_USERNAME: root
-      SPRING_DATASOURCE_PASSWORD: !Wotjd2731
+      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/bucketstore?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Seoul
+      SPRING_DATASOURCE_USERNAME: "root"
+      SPRING_DATASOURCE_PASSWORD: "rootpass"
 
       # ✅ Redis 연결
       SPRING_DATA_REDIS_HOST: redis
